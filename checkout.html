@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LuxGadgets — Checkout</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">LuxGadgets</div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container checkout-column">
+  <h1>Checkout</h1>
+  <p class="muted">Complete your purchase</p>
+
+  <section class="card">
+    <h2>Billing Details</h2>
+    <label>Full Name</label>
+    <input id="custName" placeholder="Your full name" />
+    <label>Email</label>
+    <input id="custEmail" type="email" placeholder="you@example.com" />
+    <label>Phone</label>
+    <input id="custPhone" placeholder="+254 7XX XXX XXX" />
+    <label>Delivery Address</label>
+    <input id="custAddress" placeholder="Street, City, Country" />
+  </section>
+
+  <section class="card">
+    <h2>Payment</h2>
+    <label><input type="radio" name="pay" value="mpesa" checked> M-Pesa</label>
+    <label><input type="radio" name="pay" value="card"> Card</label>
+    <label><input type="radio" name="pay" value="cod"> Cash on Delivery</label>
+  </section>
+
+  <section class="card">
+    <h2>Order Summary</h2>
+    <div id="orderSummary" class="order-summary"></div>
+    <div class="total-row"><span>Total</span><strong>KSh <span id="totalAmount"></span></strong></div>
+  </section>
+
+  <section class="card action-box">
+    <button class="btn primary full" onclick="completeOrder()">Confirm & Pay</button>
+    <a class="btn" href="cart.html">Back to Cart</a>
+  </section>
+
+  <section id="result" class="success-box" style="display:none;"></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> LuxGadgets</p>
+  </div>
+</footer>
+
+</body>
+</html>
+

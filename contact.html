@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LuxGadgets — Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">LuxGadgets</div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container contact-page">
+  <h2 class="section-title">Contact Us</h2>
+  <p class="muted">Questions? Reach our support team.</p>
+
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>Phone</h3>
+      <p><a href="tel:+254712345678">+254 712 345 678</a></p>
+    </div>
+    <div class="contact-card">
+      <h3>Email</h3>
+      <p><a href="mailto:support@luxgadgets.com">support@luxgadgets.com</a></p>
+    </div>
+    <div class="contact-card">
+      <h3>WhatsApp</h3>
+      <p><a href="https://wa.me/254712345678" target="_blank">Chat on WhatsApp</a></p>
+    </div>
+  </div>
+
+  <div class="card contact-form">
+    <h3>Send a message</h3>
+
+    <label>Name</label>
+    <input id="cName" placeholder="Your name" />
+
+    <label>Email</label>
+    <input id="cEmail" placeholder="you@example.com" />
+
+    <label>Message</label>
+    <textarea id="cMessage" rows="4" placeholder="How can we help?"></textarea>
+
+    <button class="btn primary" onclick="sendMessage()">Send Message</button>
+  </div>
+
+  <!-- Success message box -->
+  <div id="contactResult" class="success-box" style="display:none;"></div>
+
+</main>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> LuxGadgets</p>
+  </div>
+</footer>
+
+</body>
+</html>
